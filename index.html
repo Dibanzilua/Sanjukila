@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="Pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cantina Sanjukila</h1>
+        </header>
+        <div class="main-content">
+            <div class="form-section">
+                <h2>Cadastrar Produto</h2>
+                <form id="produtoForm">
+                    
+                    <div id="form-group">
+                    <label for="nome"> Nome do Produto:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    </div>
+                    
+                    <div id="form-group">
+                    <label for="preco"> Preço (AOA):</label>
+                    <input type="number" id="preco" name="preco" step="0.01" min="0" required>
+                    </div>
+
+                    <div id="form-group">
+                    <label for="quantidade"> Quantidade em estoque:</label>
+                    <input type="number" id="quantidade" name="quantidade" min="0" required>
+                    </div>
+                    
+                    <div id="form-group">
+                    <label for="descricao">Descrição:</label>
+                    <textarea id="descricao" name="descricao" rows="3">
+                    </textarea>
+                    </div>
+                    <button>Cadastrar Produto</button>
+                </form>
+            </div>
+            <div class="list-section">
+                <h2>Produtos Cadastrados</h2>
+                <div id="produtosList"></div>
+            </div>
+
+        </div>
+    </div>
+    <script src="nosso.js"></script>
+</body>
+</html>
